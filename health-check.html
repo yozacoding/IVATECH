@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Website Health Check — IVA Technologies</title>
+    <link rel="stylesheet" href="health-check.css">
+    </head>
+    <body>
+
+        <nav>
+            <div class="nav-container">
+                <div class="logo">IVA Technologies</div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#portfolio">Portfolio</a></li>
+                    <li><a href="index.html#pricing">Pricing</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            </div>
+        </nav>
+
+        <header>
+            <h1>Free Website Health Check</h1>
+            <p>A quick, honest look at what's working on your website and what's quietly costing you customers.</p>
+        </header>
+
+        <section id="intro">
+            <div class="intro-content">
+                <p>Most small business websites aren't broken. They're just neglected. Slow load times, missing calls-to-action, a homepage that hasn't changed since it launched. None of it looks urgent day to day but all of it adds up to lost customers.</p>
+                <p>This health check is a genuine, no-obligation look at your site. The same review process used on every client project at IVA Technologies. No sales pitch attached. Just a clear picture of where your site stands, and what would move the needle if you ever decide to act on it.</p>
+            </div>
+        </section>
+
+        <section id="whats-included">
+            <h2 class="section-title">What You'll Get</h2>
+            <div class="check-grid">
+                <div class="check-card">
+                    <div class="check-icon">⚡</div>
+                    <h3>Speed & Performance</h3>
+                    <p>How fast your site loads on desktop and mobile and what's slowing it down.</p>
+                </div>
+                <div class="check-card">
+                    <div class="check-icon">📱</div>
+                    <h3>Mobile Experience</h3>
+                    <p>Whether your site actually works well on a phone, where most of your visitors are.</p>
+                </div>
+                <div class="check-card">
+                    <div class="check-icon">🔍</div>
+                    <h3>SEO Fundamentals</h3>
+                    <p>The basics that search engines look for and whether your site is set up to be found at all.</p>
+                </div>
+                <div class="check-card">
+                    <div class="check-icon">🤖</div>
+                    <h3>AI Search Visibility (GEO)</h3>
+                    <p>Whether tools like ChatGPT and Google AI Overviews can actually find and cite your business.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="how-it-works">
+            <h2 class="section-title">How It Works</h2>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Submit your site</h3>
+                    <p>Fill in the short form below: Only takes a few minutes.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>We review it</h3>
+                    <p>A real, manual review of your site. Not an automated scan.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>You get the results</h3>
+                    <p>A short video walkthrough and a written summary, within 48 hours. No obligation, no pressure.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="request-form">
+            <h2 class="section-title">Request Your Free Health Check</h2>
+            <div class="form-container">
+                <form id="healthCheckForm" data-netlify="true" name="health-check">
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="website">Website URL *</label>
+                        <input type="url" id="website" name="website" placeholder="https://yourbusiness.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="frustration">What's your biggest frustration with your current site? (optional)</label>
+                        <textarea id="frustration" name="frustration" placeholder="e.g. it looks outdated, I don't think anyone finds it, I never update it..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Get My Free Health Check</button>
+                    <div class="form-message" id="formMessage"></div>
+                </form>
+            </div>
+        </section>
+
+        <div class="skip-cta">
+            <h3>Already know you need more than a check-up?</h3>
+            <p>If your site needs a full rebuild or you'd rather just talk it through, skip ahead and book a consultation directly.</p>
+            <a href="index.html#contact" class="cta-btn">Book a Consultation Instead</a>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 IVA Technologies. Australian-based, globally ready. All rights reserved.</p>
+        </footer>
+
+        <script src="script-health-check.js" type="module"></script>
+    </body>
+</html>

@@ -14,8 +14,6 @@
     --card-bg: #1a1f2e;
     --text-primary: #ffffff;
     --text-secondary: #a0aec0;
-
-    /* unified nav height for consistent layout */
     --nav-height: 70px;
 }
 
@@ -27,7 +25,6 @@ body {
     overflow-x: hidden;
 }
 
-/* Navigation */
 nav {
     position: fixed;
     top: 0;
@@ -87,9 +84,7 @@ nav {
     cursor: pointer;
 }
 
-/* Hero Section */
 .hero {
-    /* account for fixed nav so hero doesn't overflow on small screens */
     min-height: calc(100vh - var(--nav-height));
     display: flex;
     align-items: center;
@@ -103,7 +98,7 @@ nav {
     position: absolute;
     top: 0;
     left: 0;
-    width: 100%;
+    width: 100vw;
     height: 100%;
     background: radial-gradient(circle at 20% 50%, rgba(0, 102, 204, 0.2), transparent 50%),
                 radial-gradient(circle at 80% 50%, rgba(0, 255, 136, 0.15), transparent 50%);
@@ -160,6 +155,37 @@ nav {
     box-shadow: 0 10px 30px rgba(0, 180, 216, 0.4);
 }
 
+.case-study-cta {
+    display: block;
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 2.5rem;
+    background: var(--card-bg);
+    border: 1px solid rgba(0, 180, 216, 0.2);
+    border-radius: 15px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+
+.case-study-cta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 255, 136, 0.2);
+    border-color: var(--turquoise);
+}
+
+.case-study-cta h3 {
+    color: var(--turquoise);
+    font-size: 1.8rem;
+    margin-bottom: 0.75rem;
+}
+
+.case-study-cta p {
+    color: var(--text-secondary);
+    margin-bottom: 1.5rem;
+}
+
 @keyframes fadeInUp {
     from {
         opacity: 0;
@@ -171,7 +197,6 @@ nav {
     }
 }
 
-/* Section Styling */
 section {
     padding: 5rem 2rem;
     max-width: 1200px;
@@ -188,7 +213,6 @@ section {
     background-clip: text;
 }
 
-/* Services Grid */
 .services-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -219,7 +243,6 @@ section {
     margin-bottom: 1rem;
 }
 
-/* About Section */
 .about-content {
     max-width: 800px;
     margin: 0 auto;
@@ -294,7 +317,6 @@ section {
     margin-top: 0.5rem;
 }
 
-/* Before/After Comparison */
 .before-after {
     position: relative;
     padding-top: 1.5rem;
@@ -329,9 +351,6 @@ section {
     border: 1px solid var(--green);
 }
 
-/* --- Comparison List Styling --- */
-
-/* Base styles for both lists */
 .before-list, .after-list {
     list-style: none;
     padding: 0;
@@ -345,14 +364,12 @@ section {
     color: var(--text-secondary);
 }
 
-/* Styling for the "Before" list items with the X symbol */
 .before-list li:before {
     content: "❌ ";
     color: #ff6b6b;
     margin-right: 0.5rem;
 }
 
-/* Styling for the "After" list items with the checkmark symbol */
 .after-list li:before {
     content: "✓ ";
     color: var(--green);
@@ -360,7 +377,6 @@ section {
     margin-right: 0.5rem;
 }
 
-/* Adjust the comparison box to fit the list content */
 .comparison-box {
     border-radius: 8px;
     display: flex;
@@ -369,15 +385,11 @@ section {
     padding: 0.5rem 1rem;
 }
 
-/* --- Portfolio Link Button Styling --- */
-
-/* Container to add space above the link */
 .portfolio-link-container {
     margin-top: auto;
     padding-top: 1.5rem;
 }
 
-/* The new button style, based on .cta-btn */
 .portfolio-link {
     display: inline-block;
     padding: 0.7rem 1.8rem;
@@ -397,7 +409,6 @@ section {
     box-shadow: 0 10px 30px rgba(0, 180, 216, 0.4);
 }
 
-/* Pricing Cards */
 .pricing-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -451,7 +462,6 @@ section {
     margin-right: 0.5rem;
 }
 
-/* Contact Form */
 .contact-container {
     max-width: 600px;
     margin: 0 auto;
@@ -529,7 +539,6 @@ section {
     color: #ff6b6b;
 }
 
-/* Footer */
 footer {
     background: var(--navy);
     padding: 2rem;

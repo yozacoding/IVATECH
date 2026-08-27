@@ -31,24 +31,19 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     });
 });
 
-// Contact Form Handling (Updated for Netlify Forms)
+// Contact Form Handling
 const contactForm = document.getElementById('contactForm');
 const formMessage = document.getElementById('formMessage');
 
 contactForm.addEventListener('submit', function(e) {
-    // We NO LONGER use e.preventDefault() because we want Netlify to handle the form submission.
-    
-    // Show a success message to the user immediately
     formMessage.textContent = 'Thank you! We\'ll get back to you within 24 hours.';
     formMessage.className = 'form-message success';
     formMessage.style.display = 'block';
     
-    // Reset the form fields after a short delay for a better user experience
     setTimeout(() => {
         contactForm.reset();
     }, 1000);
     
-    // Hide the success message after a few seconds
     setTimeout(() => {
         formMessage.style.display = 'none';
     }, 7000);
